@@ -1,1 +1,2 @@
-This is an AI project
+This is an AI-Tutor GEN AI project
+
